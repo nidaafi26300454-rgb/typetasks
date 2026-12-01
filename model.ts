@@ -17,7 +17,7 @@ export function addTask(tasks: Task[], title: string): Task[] {
 
 export function completeTask(tasks: Task[], id: number): Task[] {
   return tasks.map(task => 
-    task.id === id ? { ...task, status: "done" } : task
+    task.id === id ? { ...task, status: "not done" } : task
   );
 }
 
